@@ -83,3 +83,11 @@ Other handy tools to get started with:
 # Line Drawing Basics
 
 TODO.
+
+# Song Syncing Basics
+
+TODO.
+
+# Additional Resources
+
+TODO.
