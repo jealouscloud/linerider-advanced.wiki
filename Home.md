@@ -15,5 +15,6 @@ and how to use them.
 
 ### Reference
 
+* [Glossary](Reference#glossary)
 * [Default Key Bindings](Reference#default-key-bindings)
 * TODO
