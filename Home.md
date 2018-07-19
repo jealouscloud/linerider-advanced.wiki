@@ -6,3 +6,14 @@ and how to use them.
 ### Getting Started
 * [Tools Overview](Getting-Started#tools-overview)
 * [Line Drawing Basics](Getting-Started#line-drawing-basics)
+* [Song Syncing Basics](Getting-Started#song-syncing-basics)
+* [Getting Help](Getting-Started#getting-help)
+
+### Advanced Features
+
+* TODO
+
+### Reference
+
+* [Default Key Bindings](Reference#default-key-bindings)
+* TODO
