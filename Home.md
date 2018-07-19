@@ -18,3 +18,8 @@ and how to use them.
 * [Glossary](Reference#glossary)
 * [Default Key Bindings](Reference#default-key-bindings)
 * TODO
+
+### External Resources
+
+* [Learning](External-Resources#learning)
+* [Examples of Great Tracks](External-Resources#examples-of-great-tracks)
