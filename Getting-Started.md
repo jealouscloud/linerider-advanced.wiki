@@ -81,6 +81,8 @@ Other handy tools to get started with:
 * Press `O` to open/load a track and `CTRL+S` to save your current track.
 * While using the select tool to select multiple line segments: cut, copy, and paste using `CTRL+X`, `CTRL+C`, and `CTRL+V`
 
+For a complete list of keyboard shortcuts see [Default Key Bindings](Reference#default-key-bindings).
+
 # Line Drawing Basics
 
 TODO.
@@ -89,6 +91,9 @@ TODO.
 
 TODO.
 
-# Additional Resources
+# Getting Help
 
 TODO.
+
+For a bigger list of learning resources, see [External Resources](External-Resources).
+
