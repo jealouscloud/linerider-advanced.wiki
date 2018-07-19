@@ -79,6 +79,7 @@ Other handy tools to get started with:
 * Scroll up/down to zoom in and out; the zoom-level is shown at the bottom-right of the window.
 * Pressing `CTRL+P` brings up the preferences editor.
 * Press `O` to open/load a track and `CTRL+S` to save your current track.
+* While using the select tool to select multiple line segments: cut, copy, and paste using `CTRL+X`, `CTRL+C`, and `CTRL+V`
 
 # Line Drawing Basics
 
